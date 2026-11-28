@@ -1,16 +1,47 @@
 class Solution {
-    int dp[1001][2001] = {0};
+public:
+    int maxValueOfCoins(const std::vector<std::vector<int>>& piles, std::size_t k) const {
+        std::vector<int> prev(k + 1, -1);
+        prev[0] = 0;
 
-  public:
-    int maxValueOfCoins(const vector<vector<int>> &piles, int left, int pile = 0) {
-        if (!left || pile >= piles.size()) return 0;
-        if (dp[pile][left]) return dp[pile][left];
+        for (const auto& pile: piles) {
+            auto dp = prev;
+            
+            int sum = 0;
+            for (const auto take: std::views::iota(1UZ, std::min(k, std::size(pile)) + 1)) {
+                sum += pile[take - 1];
 
-        int res = maxValueOfCoins(piles, left, pile + 1), sum = 0;
-        for (int i = 0; i < piles[pile].size() && i < left; i++) {
-            res = max(res, (sum += piles[pile][i]) + maxValueOfCoins(piles, left - i - 1, pile + 1));
+                for (const auto g: std::views::iota(take, k + 1)) {
+                    if (prev[g - take] == -1) continue;
+                    dp[g] = std::max(dp[g], sum + prev[g - take]);
+                }
+            }
+
+            prev.swap(dp);
         }
 
-        return dp[pile][left] = res;
+        return prev[k];
+    }
+};
+
+class Solution {
+public:
+    int maxValueOfCoins(const std::vector<std::vector<int>>& piles, std::size_t k) const {
+        std::vector<int> dp(k + 1, -1);
+
+        dp[0] = 0;
+        for (const auto& pile: piles) {
+            for (const auto g: std::views::iota(1UZ, k + 1) | std::views::reverse) {
+                int sum = 0;
+                for (const auto take: std::views::iota(1UZ, std::min(g, std::size(pile)) + 1)) {
+                    sum += pile[take - 1];
+                    if (dp[g - take] == -1) continue;
+        
+                    dp[g] = std::max(dp[g], sum + dp[g - take]);
+                }
+            }
+        }
+
+        return dp[k];
     }
 };

@@ -945,6 +945,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  1444  |    Hard    | [Number of Ways of Cutting a Pizza](Problems/1444.cpp)                                             |
 |  1447  |   Medium   | [Simplified Fractions](Problems/1447.cpp)                                                          |
 |  1448  |   Medium   | [Count Good Nodes in Binary Tree](Problems/1448.cpp)                                               |
+|  1449  |    Hard    | [Form Largest Integer With Digits That Add up to Target](Problems/1449.cpp)                       |
 |  1451  |   Medium   | [Rearrange Words in a Sentence](Problems/1451.cpp)                                                 |
 |  1452  |   Medium   | [People Whose List of Favorite Companies Is Not a Subset of Another List](Problems/1452.cpp)       |
 |  1455  |    Easy    | [Check If a Word Occurs As a Prefix of Any Word in a Sentence](Problems/1455.cpp)                  |
@@ -1145,6 +1146,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  1863  |    Easy    | [Sum of All Subset XOR Totals](Problems/1863.cpp)                                                  |
 |  1865  |   Medium   | [Finding Pairs With a Certain Sum](Problems/1865.cpp)                                              |
 |  1870  |   Medium   | [Minimum Speed to Arrive on Time](Problems/1870.cpp)                                               |
+|  1871  |   Medium   | [Jump Game VII](Problems/1871.cpp)                                                                |
 |  1873  |    Easy    | [Calculate Special Bonus](Problems/1873.cpp)                                                       |
 |  1877  |   Medium   | [Minimize Maximum Pair Sum in Array](Problems/1877.cpp)                                            |
 |  1882  |   Medium   | [Process Tasks Using Servers](Problems/1882.cpp)                                                  |
@@ -1403,6 +1405,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2579  |   Medium   | [Count Total Number of Colored Cells](Problems/2579.cpp)                                           |
 |  2582  |    Easy    | [Pass the Pillow](Problems/2582.cpp)                                                               |
 |  2583  |   Medium   | [Kth Largest Sum in a Binary Tree](Problems/2583.cpp)                                              |
+|  2585  |    Hard    | [Number of Ways to Earn Points](Problems/2585.cpp)                                                |
 |  2588  |   Medium   | [Count the Number of Beautiful Subarrays](Problems/2588.cpp)                                       |
 |  2592  |   Medium   | [Maximize Greatness of an Array](Problems/2592.cpp)                                                |
 |  2593  |   Medium   | [Find Score of an Array After Marking All Elements](Problems/2593.cpp)                             |
@@ -1463,6 +1466,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2779  |   Medium   | [Maximum Beauty of an Array After Applying Operation](Problems/2779.cpp)                           |
 |  2780  |   Medium   | [Minimum Index of a Valid Split](Problems/2780.cpp)                                                |
 |  2785  |   Medium   | [Sort Vowels in a String](Problems/2785.cpp)                                                       |
+|  2787  |   Medium   | [Ways to Express an Integer as Sum of Powers](Problems/2787.cpp)                                  |
 |  2798  |    Easy    | [Number of Employees Who Met the Target](Problems/2798.cpp)                                        |
 |  2799  |   Medium   | [Count Complete Subarrays in an Array](Problems/2799.cpp)                                          |
 |  2807  |   Medium   | [Insert Greatest Common Divisors in Linked List](Problems/2807.cpp)                                |
@@ -1487,6 +1491,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2909  |   Medium   | [Minimum Sum of Mountain Triplets II](Problems/2909.cpp)                                           |
 |  2911  |    Hard    | [Minimum Changes to Make K Semi-palindromes](Problems/2911.cpp)                                   |
 |  2914  |   Medium   | [Minimum Number of Changes to Make Binary String Beautiful](Problems/2914.cpp)                     |
+|  2915  |   Medium   | [Length of the Longest Subsequence That Sums to Target](Problems/2915.cpp)                        |
 |  2924  |   Medium   | [Find Champion II](Problems/2924.cpp)                                                              |
 |  2931  |    Hard    | [Maximum Spending After Buying Items](Problems/2931.cpp)                                           |
 |  2938  |   Medium   | [Separate Black and White Balls](Problems/2938.cpp)                                                |

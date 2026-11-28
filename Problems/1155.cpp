@@ -1,19 +1,77 @@
 class Solution {
-    static const int MOD = 1E9 + 7;
-    static int dp[31][1001];
+public:
+    int numRollsToTarget(int n, int k, int target) const {
+        static constexpr int mod = 1e9 + 7;
 
-  public:
-    Solution() { memset(dp, 0xFF, sizeof(dp)); }
-    int numRollsToTarget(int n, int k, int target, int crnt = 0) {
-        if (target < 0) return 0;
-        if (crnt == n) return target == 0;
-        if (dp[crnt][target] != -1) return dp[crnt][target];
-        int res = 0;
-        for (int i = 1; i <= k; i++) {
-            res = (res + numRollsToTarget(n, k, target - i, crnt + 1)) % MOD;
+        std::vector<int> dp(target + 1, 0);
+        std::vector<int> prev(target + 1, 0);
+
+        prev[0] = 1;
+        for (const auto dice: std::views::iota(0, n)) {
+            for (const auto num: std::views::iota(1, k + 1)) {
+                if (num > target) continue;
+                for (const auto g: std::views::iota(num, target + 1)) {
+                    dp[g] = (dp[g] + prev[g - num]) % mod;
+                }
+            }
+
+            std::swap(prev, dp);
+            std::ranges::fill(dp, 0);
         }
-        return dp[crnt][target] = res;
+
+        return prev[target];
     }
 };
 
-int Solution::dp[31][1001];
+class Solution {
+public:
+    int numRollsToTarget(int n, int k, int target) const {
+        static constexpr int mod = 1e9 + 7;
+        std::vector<int> dp(target + 1, 0);
+
+        dp[0] = 1;
+        for (const auto time: std::views::iota(0, n)) {
+            for (const auto g: std::views::iota(1, target + 1) | std::views::reverse) {
+                int ways = 0;
+                for (const auto num: std::views::iota(1, std::min(k, g) + 1)) {
+                    ways = (ways + dp[g - num]) % mod;
+                }
+                dp[g] = ways;
+            }
+
+            dp[0] = 0;
+        }
+
+        return dp[target];
+    }
+};
+
+class Solution {
+public:
+    int numRollsToTarget(int n, int k, int target) const {
+        static constexpr int mod = 1e9 + 7;
+
+        std::vector<int> prev(target + 1, 0);
+        std::vector<int> dp(target + 1, 0);
+        prev[0] = 1;
+
+        for (const auto dice: std::views::iota(0, n)) {
+            long long window = 0;
+            dp[0] = 0;
+
+            for (int g = 1; g <= target; ++g) {
+                window += prev[g - 1];
+
+                if (g > k) {
+                    window -= prev[g - k - 1];
+                }
+
+                window = (window + mod) % mod;
+                dp[g] = window;
+            }
+
+            prev.swap(dp);
+        }
+        return prev[target];
+    }
+};
