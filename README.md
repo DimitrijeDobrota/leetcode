@@ -1575,5 +1575,6 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3934  |    Hard    | [Smallest Unique Subarray](Problems/3934.cpp)                                                     |
 |  3942  |   Medium   | [Minimum Operations to Sort a Permutation](Problems/3942.cpp)                                     |
 |  3946  |   Medium   | [Maximum Number of Items From Sale I](Problems/3946.cpp)                                          |
+|  3947  |   Medium   | [Maximum Number of Items From Sale II](Problems/3947.cpp)                                         |
 |  3963  |    Easy    | [Create Grid With Exactly One Path](Problems/3963.cpp)                                            |
 |  3970  |   Medium   | [Shortest Path With At Most K Consecutive Identical Characters](Problems/3970.cpp)                |
