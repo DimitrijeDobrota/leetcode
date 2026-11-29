@@ -1107,6 +1107,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  1765  |   Medium   | [Map of Highest Peak](Problems/1765.cpp)                                                           |
 |  1768  |    Easy    | [Merge Strings Alternately](Problems/1768.cpp)                                                     |
 |  1769  |   Medium   | [Minimum Number of Operations to Move All Balls to Each Box](Problems/1769.cpp)                    |
+|  1774  |   Medium   | [Closest Dessert Cost](Problems/1774.cpp)                                                         |
 |  1775  |   Medium   | [Equal Sum Arrays With Minimum Number of Operations](Problems/1775.cpp)                            |
 |  1780  |   Medium   | [Check if Number is a Sum of Powers of Three](Problems/1780.cpp)                                   |
 |  1781  |   Medium   | [Sum of Beauty of All Substrings](Problems/1781.cpp)                                               |
@@ -1191,6 +1192,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  1976  |   Medium   | [Number of Ways to Arrive at Destination](Problems/1976.cpp)                                       |
 |  1978  |    Easy    | [Employees Whose Manager Left the Company](Problems/1978.cpp)                                      |
 |  1980  |   Medium   | [Find Unique Binary String](Problems/1980.cpp)                                                     |
+|  1981  |   Medium   | [Minimize the Difference Between Target and Chosen Elements](Problems/1981.cpp)                   |
 |  1991  |    Easy    | [Find the Middle Index in Array](Problems/1991.cpp)                                                |
 |  1992  |   Medium   | [Find All Groups of Farmland](Problems/1992.cpp)                                                   |
 |  2000  |    Easy    | [Reverse Prefix of Word](Problems/2000.cpp)                                                        |
