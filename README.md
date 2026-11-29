@@ -1222,6 +1222,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2073  |    Easy    | [Time Needed to Buy Tickets](Problems/2073.cpp)                                                    |
 |  2074  |   Medium   | [Reverse Nodes in Even Length Groups](Problems/2074.cpp)                                           |
 |  2075  |   Medium   | [Decode the Slanted Ciphertext](Problems/2075.cpp)                                                 |
+|  2076  |    Hard    | [Process Restricted Friend Requests](Problems/2076.cpp)                                           |
 |  2079  |   Medium   | [Watering Plants](Problems/2079.cpp)                                                               |
 |  2080  |   Medium   | [Range Frequency Queries](Problems/2080.cpp)                                                       |
 |  2085  |    Easy    | [Count Common Words With One Occurrence](Problems/2085.cpp)                                        |
