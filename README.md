@@ -1386,6 +1386,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2501  |   Medium   | [Longest Square Streak in an Array](Problems/2501.cpp)                                             |
 |  2516  |   Medium   | [Take K of Each Character From Left and Right](Problems/2516.cpp)                                  |
 |  2517  |   Medium   | [Maximum Tastiness of Candy Basket](Problems/2517.cpp)                                             |
+|  2518  |    Hard    | [Number of Great Partitions](Problems/2518.cpp)                                                   |
 |  2523  |   Medium   | [Closest Prime Numbers in Range](Problems/2523.cpp)                                               |
 |  2526  |   Medium   | [Find Consecutive Integers from a Data Stream](Problems/2526.cpp)                                  |
 |  2527  |   Medium   | [Find Xor-Beauty of Array](Problems/2527.cpp)                                                      |
