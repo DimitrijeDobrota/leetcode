@@ -808,6 +808,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  1187  |    Hard    | [Make Array Strictly Increasing](Problems/1187.cpp)                                                |
 |  1190  |   Medium   | [Reverse Substrings Between Each Pair of Parentheses](Problems/1190.cpp)                           |
 |  1193  |   Medium   | [Monthly Transactions I](Problems/1193.cpp)                                                        |
+|  1201  |   Medium   | [Ugly Number III](Problems/1201.cpp)                                                              |
 |  1202  |   Medium   | [Smallest String With Swaps](Problems/1202.cpp)                                                    |
 |  1203  |    Hard    | [Sort Items by Groups Respecting Dependencies](Problems/1203.cpp)                                  |
 |  1204  |   Medium   | [Last Person to Fit in the Bus](Problems/1204.cpp)                                                 |
