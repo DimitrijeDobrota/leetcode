@@ -1,29 +1,44 @@
 class Solution {
-  public:
-    vector<int> maximumBobPoints(const int numArrows, const vector<int> &aliceArrows) const {
-        vector<int> res;
-        int maxi = 0;
+public:
+    const std::vector<int> maximumBobPoints(int numArrows, const std::vector<int>& aliceArrows) const {
+        static constexpr auto inf = std::numeric_limits<int>::max() / 2;
+        static constexpr int maxScore = 66;
 
-        for (int i = 0; i < (1 << 11); i++) {
-            unsigned mask = i, score = 0, total = 0;
-            static int crnt[12];
+        std::vector<std::vector<int>> take(12, std::vector(maxScore + 1, 0)); 
+        std::vector<std::vector<int>> dp(12, std::vector(maxScore + 1, inf));
 
-            memset(crnt, 0x00, sizeof(crnt));
-            while (mask) {
-                int idx = std::countr_zero(mask);
-                mask ^= 1u << idx++;
+        dp[0][0] = 0;
+        for (const auto section: std::views::iota(1, 12)) {
+            dp[section] = dp[section - 1];
+            const auto needed = aliceArrows[section] + 1;
+            for (const auto score: std::views::iota(section, maxScore + 1)) {
+                const auto used = dp[section - 1][score - section];
+                if (used == inf) continue;
 
-                total += crnt[idx] = aliceArrows[idx] + 1;
-                score += idx;
-            }
+                const auto candid = used + needed;
+                if (candid > numArrows) continue;
+                if (candid >= dp[section][score]) continue;
 
-            if (total <= numArrows && score > maxi) {
-                res = vector<int>(crnt, crnt + 12);
-                res[0] += numArrows - total;
-                maxi = score;
+                dp[section][score] = candid;
+                take[section][score] = true;
             }
         }
 
-        return res;
+        const auto pos = std::ranges::find_last_if(dp.back(), [&](int used) { return used <= numArrows; });
+        int score = std::ranges::distance(dp.back().begin(), pos.begin());
+
+        int remaining = numArrows;
+        std::vector<int> result(12, 0);
+        for (const auto section: std::views::iota(1, 12) | std::views::reverse) {
+            if (!take[section][score]) continue;
+
+            const int needed = aliceArrows[section] + 1;
+            result[section] = needed;
+            remaining -= needed;
+            score -= section;
+        }
+
+        result[0] = remaining;
+        return result;
     }
 };

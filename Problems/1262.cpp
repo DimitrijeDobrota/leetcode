@@ -1,12 +1,14 @@
 class Solution {
-  public:
-    int maxSumDivThree(const vector<int> &nums) const {
-        int dp[3] = {0}, prev[3];
+public:
+    int maxSumDivThree(const std::vector<int>& nums) const {
+        std::array<int, 3> dp{};
 
-        for (const int n : nums) {
-            memcpy(prev, dp, 3 * sizeof(int));
-            for (const int prev : span(prev, 3)) {
-                dp[(prev + n) % 3] = max(dp[(prev + n) % 3], prev + n);
+        for (const auto num: nums) {
+            auto prev = dp;
+            for (const auto mod: std::views::iota(0, 3)) {
+                const auto next = num + prev[mod];
+                auto& slot = dp[next % 3];
+                slot = std::max(slot, next);
             }
         }
 

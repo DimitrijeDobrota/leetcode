@@ -1539,6 +1539,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3152  |   Medium   | [Special Array II](Problems/3152.cpp)                                                              |
 |  3159  |   Medium   | [Find Occurrences of an Element in an Array](Problems/3159.cpp)                                    |
 |  3163  |   Medium   | [String Compression III](Problems/3163.cpp)                                                        |
+|  3180  |   Medium   | [Maximum Total Reward Using Operations I](Problems/3180.cpp)                                      |
 |  3190  |    Easy    | [Find Minimum Operations to Make All Elements Divisible by Three](Problems/3190.cpp)               |
 |  3191  |   Medium   | [Minimum Operations to Make Binary Array Elements Equal to One I](Problems/3191.cpp)               |
 |  3192  |   Medium   | [Minimum Operations to Make Binary Array Elements Equal to One II](Problems/3192.cpp)              |
@@ -1564,6 +1565,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3331  |   Medium   | [Find Subtree Sizes After Changes](Problems/3331.cpp)                                             |
 |  3360  |    Easy    | [Stone Removal Game](Problems/3360.cpp)                                                           |
 |  3364  |    Easy    | [Minimum Positive Sum Subarray ](Problems/3364.cpp)                                               |
+|  3366  |   Medium   | [Minimum Array Sum](Problems/3366.cpp)                                                            |
 |  3402  |    Easy    | [Minimum Operations to Make Columns Strictly Increasing](Problems/3402.cpp)                       |
 |  3411  |    Easy    | [Maximum Subarray With Equal Products](Problems/3411.cpp)                                         |
 |  3420  |    Hard    | [Count Non-Decreasing Subarrays After K Operations](Problems/3420.cpp)                            |

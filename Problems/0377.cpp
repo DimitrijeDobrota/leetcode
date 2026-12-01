@@ -1,13 +1,17 @@
 class Solution {
-  public:
-    int combinationSum4(vector<int> &nums, int target) {
-        vector<long long> dp(target + 1, 0);
+public:
+    int combinationSum4(const std::vector<int>& nums, int target) const {
+        static constexpr long long limit = std::numeric_limits<int>::max();
+        std::vector<long long> dp(target + 1, 0);
+
         dp[0] = 1;
+        for (const auto g: std::views::iota(1, target + 1)) {
+            for (const auto num: nums) {
+                if (num > g) continue;
+                dp[g] = std::min(limit, dp[g] + dp[g - num]);
+            }
+        }
 
-        for (int i = 1; i <= target; i++)
-            for (int num : nums)
-                if (i - num >= 0) dp[i] = (dp[i] + dp[i - num]) % INT_MAX;
-
-        return dp.back();
+        return dp[target];
     }
 };
