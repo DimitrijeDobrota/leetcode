@@ -1,52 +1,78 @@
 class Solution {
-  public:
-    vector<int> sortItems(int n, int m, vector<int> &group, const vector<vector<int>> &beforeItems) {
-        for (int &g : group)
-            if (g == -1) g = m++;
+public:
+    std::vector<int> sortItems(
+        int n,
+        int m,
+        std::vector<int>& group, 
+        const std::vector<std::vector<int>>& beforeItems)
+    const {
+        std::vector<std::vector<int>> group_items(m);
+        for (auto&& [item, group_id]: group | std::views::enumerate) {
+            if (group_id == -1) {
+                group_items.emplace_back();
+                group_id = m++;
+            }
+            group_items[group_id].emplace_back(item);
+        }
 
-        vector<unordered_set<int>> gadj(m);
-        vector<vector<int>> adj(n), ordered(m);
-        vector<int> gcount(m, 0), count(n, 0);
-        queue<int> q;
+        std::vector<int> item_indegree(n, 0);
+        std::vector<std::vector<int>> item_after(n);
 
-        for (int i = 0; i < n; i++) {
-            count[i] = beforeItems[i].size();
-            for (int elem : beforeItems[i]) {
-                adj[elem].push_back(i);
-                if (group[elem] == group[i]) continue;
-                if (gadj[group[elem]].count(group[i])) continue;
-                gadj[group[elem]].insert(group[i]);
-                gcount[group[i]]++;
+        std::vector<int> group_indegree(m, 0);
+        std::vector<std::vector<int>> group_after(m);
+        for (const auto& [item, prereq]: beforeItems | std::views::enumerate) {
+            for (const auto before: prereq) {
+                if (group[before] == group[item]) {
+                    item_after[before].emplace_back(item);
+                    item_indegree[item]++;
+                } else {
+                    group_after[group[before]].emplace_back(group[item]);
+                    group_indegree[group[item]]++;
+                }
             }
         }
 
-        int cnt = 0;
-        for (int i = 0; i < n; i++)
-            if (!count[i]) q.push(i);
-        while (!q.empty()) {
-            const int root = q.front();
-            ordered[group[root]].push_back(root);
-            for (int next : adj[q.front()]) {
-                if (!--count[next]) q.push(next);
+        const auto top_sort = [](auto& stack, auto&& items, auto& count, const auto& after, auto action) {
+            for (const auto item: items) {
+                if (count[item] != 0) continue;
+                stack.emplace_back(item);
             }
-            q.pop();
-            cnt++;
-        }
-
-        if (cnt != n) return {};
-
-        vector<int> res;
-        for (int i = 0; i < m; i++)
-            if (!gcount[i]) q.push(i);
-        while (!q.empty()) {
-            const int root = q.front();
-            res.insert(res.end(), ordered[root].begin(), ordered[root].end());
-            for (int next : gadj[q.front()]) {
-                if (!--gcount[next]) q.push(next);
+    
+            std::size_t processed = 0;
+            while (!std::empty(stack)) {
+                const auto item = stack.back();
+                stack.pop_back();
+    
+                if (!action(item)) return false;
+                processed++;
+    
+                for (const auto next: after[item]) {
+                    if (--count[next] != 0) continue;
+                    stack.emplace_back(next);
+                }
             }
-            q.pop();
-        }
 
-        return res.size() == n ? res : vector<int>();
+            return processed == std::size(items);
+        };
+
+        std::vector<int> group_stack;
+        std::vector<int> item_stack;
+        std::vector<int> result;
+        group_stack.reserve(m);
+        item_stack.reserve(n);
+        result.reserve(n);
+
+        const auto success = top_sort(
+            group_stack, std::views::iota(0, m), group_indegree, group_after,
+            [&](const auto group_id) {
+                return top_sort(
+                    item_stack, group_items[group_id], item_indegree, item_after,
+                    [&](const auto item) { 
+                        result.emplace_back(item);
+                        return true;
+                    });
+            });
+
+        return success ? result : std::vector<int>{};
     }
 };
