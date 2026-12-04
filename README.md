@@ -1569,6 +1569,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3402  |    Easy    | [Minimum Operations to Make Columns Strictly Increasing](Problems/3402.cpp)                       |
 |  3411  |    Easy    | [Maximum Subarray With Equal Products](Problems/3411.cpp)                                         |
 |  3420  |    Hard    | [Count Non-Decreasing Subarrays After K Operations](Problems/3420.cpp)                            |
+|  3489  |   Medium   | [Zero Array Transformation IV](Problems/3489.cpp)                                                 |
 |  3505  |    Hard    | [Minimum Operations to Make Elements Within K Subarrays Equal](Problems/3505.cpp)                 |
 |  3551  |   Medium   | [Minimum Swaps to Sort by Digit Sum](Problems/3551.cpp)                                           |
 |  3553  |    Hard    | [Minimum Weighted Subgraph With the Required Paths II](Problems/3553.cpp)                         |
@@ -1577,6 +1578,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3619  |   Medium   | [Count Islands With Total Value Divisible by K](Problems/3619.cpp)                                |
 |  3644  |   Medium   | [Maximum K to Sort a Permutation](Problems/3644.cpp)                                              |
 |  3665  |   Medium   | [Twisted Mirror Path Count](Problems/3665.cpp)                                                    |
+|  3685  |   Medium   | [Subsequence Sum After Capping Elements](Problems/3685.cpp)                                       |
 |  3693  |   Medium   | [Climbing Stairs II](Problems/3693.cpp)                                                           |
 |  3736  |    Easy    | [Minimum Moves to Equal Array Elements III](Problems/3736.cpp)                                    |
 |  3789  |   Medium   | [Minimum Cost to Acquire Required Items](Problems/3789.cpp)                                       |
