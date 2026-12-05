@@ -1574,6 +1574,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3551  |   Medium   | [Minimum Swaps to Sort by Digit Sum](Problems/3551.cpp)                                           |
 |  3553  |    Hard    | [Minimum Weighted Subgraph With the Required Paths II](Problems/3553.cpp)                         |
 |  3559  |    Hard    | [Number of Ways to Assign Edge Weights II](Problems/3559.cpp)                                     |
+|  3561  |   Medium   | [Resulting String After Adjacent Removals](Problems/3561.cpp)                                     |
 |  3585  |    Hard    | [Find Weighted Median Node in Tree](Problems/3585.cpp)                                            |
 |  3619  |   Medium   | [Count Islands With Total Value Divisible by K](Problems/3619.cpp)                                |
 |  3644  |   Medium   | [Maximum K to Sort a Permutation](Problems/3644.cpp)                                              |
