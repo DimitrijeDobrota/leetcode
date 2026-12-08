@@ -1291,6 +1291,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2246  |    Hard    | [Longest Path With Different Adjacent Characters](Problems/2246.cpp)                               |
 |  2249  |   Medium   | [Count Lattice Points Inside a Circle](Problems/2249.cpp)                                          |
 |  2251  |    Hard    | [Number of Flowers in Full Bloom](Problems/2251.cpp)                                               |
+|  2256  |   Medium   | [Minimum Average Difference](Problems/2256.cpp)                                                   |
 |  2257  |   Medium   | [Count Unguarded Cells in the Grid](Problems/2257.cpp)                                             |
 |  2260  |   Medium   | [Minimum Consecutive Cards to Pick Up](Problems/2260.cpp)                                          |
 |  2264  |    Easy    | [Largest 3-Same-Digit Number in String](Problems/2264.cpp)                                         |
