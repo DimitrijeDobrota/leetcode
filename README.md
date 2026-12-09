@@ -1307,6 +1307,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2294  |   Medium   | [Partition Array Such That Maximum Difference Is K](Problems/2294.cpp)                             |
 |  2295  |   Medium   | [Replace Elements in an Array](Problems/2295.cpp)                                                  |
 |  2300  |   Medium   | [Successful Pairs of Spells and Potions](Problems/2300.cpp)                                        |
+|  2301  |    Hard    | [Match Substring After Replacement](Problems/2301.cpp)                                            |
 |  2304  |   Medium   | [Minimum Path Cost in a Grid](Problems/2304.cpp)                                                   |
 |  2305  |   Medium   | [Fair Distribution of Cookies](Problems/2305.cpp)                                                  |
 |  2306  |    Hard    | [Naming a Company](Problems/2306.cpp)                                                              |
