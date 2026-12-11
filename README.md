@@ -1597,3 +1597,4 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3947  |   Medium   | [Maximum Number of Items From Sale II](Problems/3947.cpp)                                         |
 |  3963  |    Easy    | [Create Grid With Exactly One Path](Problems/3963.cpp)                                            |
 |  3970  |   Medium   | [Shortest Path With At Most K Consecutive Identical Characters](Problems/3970.cpp)                |
+|  3983  |   Medium   | [Subsequence After One Replacement](Problems/3983.cpp)                                            |
