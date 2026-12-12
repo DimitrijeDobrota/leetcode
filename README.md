@@ -1584,6 +1584,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3665  |   Medium   | [Twisted Mirror Path Count](Problems/3665.cpp)                                                    |
 |  3685  |   Medium   | [Subsequence Sum After Capping Elements](Problems/3685.cpp)                                       |
 |  3693  |   Medium   | [Climbing Stairs II](Problems/3693.cpp)                                                           |
+|  3732  |   Medium   | [Maximum Product of Three Elements After One Replacement](Problems/3732.cpp)                      |
 |  3736  |    Easy    | [Minimum Moves to Equal Array Elements III](Problems/3736.cpp)                                    |
 |  3789  |   Medium   | [Minimum Cost to Acquire Required Items](Problems/3789.cpp)                                       |
 |  3841  |    Hard    | [Palindromic Path Queries in a Tree](Problems/3841.cpp)                                           |
