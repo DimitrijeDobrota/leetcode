@@ -1408,6 +1408,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2567  |   Medium   | [Minimum Score by Changing Two Elements](Problems/2567.cpp)                                       |
 |  2568  |   Medium   | [Minimum Impossible OR](Problems/2568.cpp)                                                         |
 |  2571  |   Medium   | [Minimum Operations to Reduce an Integer to 0](Problems/2571.cpp)                                  |
+|  2572  |   Medium   | [Count the Number of Square-Free Subsets](Problems/2572.cpp)                                      |
 |  2574  |    Easy    | [Left and Right Sum Differences](Problems/2574.cpp)                                                |
 |  2577  |    Hard    | [Minimum Time to Visit a Cell In a Grid](Problems/2577.cpp)                                        |
 |  2579  |   Medium   | [Count Total Number of Colored Cells](Problems/2579.cpp)                                           |
@@ -1578,7 +1579,9 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3553  |    Hard    | [Minimum Weighted Subgraph With the Required Paths II](Problems/3553.cpp)                         |
 |  3559  |    Hard    | [Number of Ways to Assign Edge Weights II](Problems/3559.cpp)                                     |
 |  3561  |   Medium   | [Resulting String After Adjacent Removals](Problems/3561.cpp)                                     |
+|  3566  |   Medium   | [Partition Array into Two Equal Product Subsets](Problems/3566.cpp)                               |
 |  3585  |    Hard    | [Find Weighted Median Node in Tree](Problems/3585.cpp)                                            |
+|  3592  |   Medium   | [Inverse Coin Change](Problems/3592.cpp)                                                          |
 |  3619  |   Medium   | [Count Islands With Total Value Divisible by K](Problems/3619.cpp)                                |
 |  3644  |   Medium   | [Maximum K to Sort a Permutation](Problems/3644.cpp)                                              |
 |  3665  |   Medium   | [Twisted Mirror Path Count](Problems/3665.cpp)                                                    |
@@ -1589,6 +1592,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3789  |   Medium   | [Minimum Cost to Acquire Required Items](Problems/3789.cpp)                                       |
 |  3841  |    Hard    | [Palindromic Path Queries in a Tree](Problems/3841.cpp)                                           |
 |  3863  |   Medium   | [Minimum Operations to Sort a String](Problems/3863.cpp)                                          |
+|  3877  |   Medium   | [Minimum Removals to Achieve Target XOR](Problems/3877.cpp)                                       |
 |  3882  |   Medium   | [Minimum XOR Path in a Grid](Problems/3882.cpp)                                                   |
 |  3884  |    Easy    | [First Matching Character From Both Ends](Problems/3884.cpp)                                      |
 |  3886  |    Hard    | [Sum of Sortable Integers](Problems/3886.cpp)                                                     |
@@ -1599,3 +1603,4 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3963  |    Easy    | [Create Grid With Exactly One Path](Problems/3963.cpp)                                            |
 |  3970  |   Medium   | [Shortest Path With At Most K Consecutive Identical Characters](Problems/3970.cpp)                |
 |  3983  |   Medium   | [Subsequence After One Replacement](Problems/3983.cpp)                                            |
+|  4040  |   Medium   | [Minimum Operations to Form Subset Sum I](Problems/4040.cpp)                                      |
