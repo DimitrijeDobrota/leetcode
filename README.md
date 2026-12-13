@@ -1138,6 +1138,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  1835  |    Hard    | [Find XOR Sum of All Pairs Bitwise AND](Problems/1835.cpp)                                         |
 |  1838  |   Medium   | [Frequency of the Most Frequent Element](Problems/1838.cpp)                                        |
 |  1839  |   Medium   | [Longest Substring Of All Vowels in Order](Problems/1839.cpp)                                      |
+|  1844  |    Easy    | [Replace All Digits with Characters](Problems/1844.cpp)                                           |
 |  1845  |   Medium   | [Seat Reservation Manager](Problems/1845.cpp)                                                      |
 |  1846  |   Medium   | [Maximum Element After Decreasing and Rearranging](Problems/1846.cpp)                              |
 |  1850  |   Medium   | [Minimum Adjacent Swaps to Reach the Kth Smallest Number](Problems/1850.cpp)                       |
