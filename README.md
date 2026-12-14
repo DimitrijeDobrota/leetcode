@@ -1232,6 +1232,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  2085  |    Easy    | [Count Common Words With One Occurrence](Problems/2085.cpp)                                        |
 |  2086  |   Medium   | [Minimum Number of Food Buckets to Feed the Hamsters](Problems/2086.cpp)                          |
 |  2087  |   Medium   | [Minimum Cost Homecoming of a Robot in a Grid](Problems/2087.cpp)                                  |
+|  2088  |    Hard    | [Count Fertile Pyramids in a Land](Problems/2088.cpp)                                             |
 |  2089  |    Easy    | [Find Target Indices After Sorting Array](Problems/2089.cpp)                                      |
 |  2090  |   Medium   | [K Radius Subarray Averages](Problems/2090.cpp)                                                    |
 |  2091  |   Medium   | [Removing Minimum and Maximum From Array](Problems/2091.cpp)                                       |
