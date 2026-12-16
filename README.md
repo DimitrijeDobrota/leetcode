@@ -1591,6 +1591,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3693  |   Medium   | [Climbing Stairs II](Problems/3693.cpp)                                                           |
 |  3732  |   Medium   | [Maximum Product of Three Elements After One Replacement](Problems/3732.cpp)                      |
 |  3736  |    Easy    | [Minimum Moves to Equal Array Elements III](Problems/3736.cpp)                                    |
+|  3738  |   Medium   | [Longest Non-Decreasing Subarray After Replacing at Most One Element](Problems/3738.cpp)          |
 |  3789  |   Medium   | [Minimum Cost to Acquire Required Items](Problems/3789.cpp)                                       |
 |  3841  |    Hard    | [Palindromic Path Queries in a Tree](Problems/3841.cpp)                                           |
 |  3863  |   Medium   | [Minimum Operations to Sort a String](Problems/3863.cpp)                                          |
