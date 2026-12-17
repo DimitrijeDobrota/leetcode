@@ -1595,6 +1595,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3789  |   Medium   | [Minimum Cost to Acquire Required Items](Problems/3789.cpp)                                       |
 |  3841  |    Hard    | [Palindromic Path Queries in a Tree](Problems/3841.cpp)                                           |
 |  3863  |   Medium   | [Minimum Operations to Sort a String](Problems/3863.cpp)                                          |
+|  3872  |   Medium   | [Longest Arithmetic Sequence After Changing At Most One Element](Problems/3872.cpp)               |
 |  3877  |   Medium   | [Minimum Removals to Achieve Target XOR](Problems/3877.cpp)                                       |
 |  3882  |   Medium   | [Minimum XOR Path in a Grid](Problems/3882.cpp)                                                   |
 |  3884  |    Easy    | [First Matching Character From Both Ends](Problems/3884.cpp)                                      |
