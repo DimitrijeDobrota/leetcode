@@ -1576,6 +1576,7 @@ Compatible Union Find solutions include the shared template; specialized variant
 |  3411  |    Easy    | [Maximum Subarray With Equal Products](Problems/3411.cpp)                                         |
 |  3420  |    Hard    | [Count Non-Decreasing Subarrays After K Operations](Problems/3420.cpp)                            |
 |  3489  |   Medium   | [Zero Array Transformation IV](Problems/3489.cpp)                                                 |
+|  3500  |    Hard    | [Minimum Cost to Divide Array Into Subarrays](Problems/3500.cpp)                                  |
 |  3505  |    Hard    | [Minimum Operations to Make Elements Within K Subarrays Equal](Problems/3505.cpp)                 |
 |  3551  |   Medium   | [Minimum Swaps to Sort by Digit Sum](Problems/3551.cpp)                                           |
 |  3553  |    Hard    | [Minimum Weighted Subgraph With the Required Paths II](Problems/3553.cpp)                         |
